@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output/log files
+error_log.txt
+exam_scores.txt
+invalid_entries.txt
+valid_entries.txt
+decrypted_output.txt

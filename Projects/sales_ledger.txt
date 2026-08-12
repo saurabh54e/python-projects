@@ -1,0 +1,6 @@
+TX10001|2025-05-01|Laptop|49999.99
+TX10002|2025-05-01|Phone|19999.50
+TX10003|2025-05-02|Tablet|15000.00
+TX10004|2025-05-02|Laptop|49999.99
+TX10001|2025-05-01|Laptop|49999.99  # duplicate entry for testing
+INVALIDLINEWITHOU-one|abcd         # malformed amount

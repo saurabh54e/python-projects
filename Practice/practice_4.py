@@ -1,0 +1,8 @@
+a = int(input("Enter the first Number "))
+b = int(input("Enter the second  Number "))
+print ("sum is ", a+b)
+print ("difference is ", a-b)
+print ("Product is ", a*b)
+print ("Divisor is ", a/b if b != 0 else  "Division By zer0 error" )
+print ("f  {a} is" " even" if a % 2 == 0 else "is odd" )
+print ("f  {b} is" " even" if b % 2 == 0 else "is odd" )
